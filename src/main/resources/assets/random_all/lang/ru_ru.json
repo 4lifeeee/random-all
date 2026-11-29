@@ -1,0 +1,7 @@
+{
+  "block.random_all.random_all": "Случайная награда",
+  "tooltip.random_all.random_all": "Разбейте в выживании, чтобы запустить рулетку.",
+  "message.random_all.reward.block": "Ваш блок: %s",
+  "message.random_all.reward.item": "Ваш предмет: %s",
+  "modmenu.descriptionTranslation.random_all": "Разбейте блок в выживании, чтобы запустить рулетку. Выигранный блок или предмет выпадет с тихим розовым фейерверком."
+}

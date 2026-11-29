@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "random_all:block/random_all"
+    }
+  }
+}

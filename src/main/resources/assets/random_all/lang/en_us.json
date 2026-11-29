@@ -1,0 +1,7 @@
+{
+  "block.random_all.random_all": "Random All",
+  "tooltip.random_all.random_all": "Break in Survival to spin for a reward.",
+  "message.random_all.reward.block": "Your block: %s",
+  "message.random_all.reward.item": "Your item: %s",
+  "modmenu.descriptionTranslation.random_all": "Break Random All in Survival to spin a roulette of blocks and items and launch the winning reward in a soft pink firework."
+}
