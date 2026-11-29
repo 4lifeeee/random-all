@@ -8,7 +8,7 @@
 
 Break a purple mystery block and watch blocks and items race past the pink pointers. The roulette slows to a stop, then the winning reward flies into the world in a soft pink firework burst. It might be a familiar block or something from another mod you installed.
 
-[Download the latest release](https://github.com/4lifeeee/random-all/releases/latest) · [Changelog](CHANGELOG.md) · [Русский](#русский)
+[Download the latest release](https://github.com/4lifeeee/random-all/releases/latest) · [Changelog](CHANGELOG.md)
 
 ## How it works
 
@@ -49,15 +49,3 @@ On Windows, use `gradlew.bat clean build`. The installable JAR is `build/libs/ra
 ## Credits and license
 
 Random All by 4life is credited to **4life** and distributed under [CC0-1.0](LICENSE). OpenAI Codex assisted with implementation, testing, and documentation. The block texture was created with OpenAI image generation for this project.
-
-## Русский
-
-**Random All by 4life** добавляет одноразовый блок **Случайная награда**. Его можно взять во вкладке **Функциональные блоки** творческого инвентаря. При разрушении в выживании над панелью быстрого доступа запускается рулетка. Через 48 тиков, примерно 2,4 секунды, она останавливается, и награда из центральной ячейки вылетает в мир. Игроки поблизости видят розовые искры и слышат тихий хлопок. Фейерверк не наносит урона.
-
-Шанс получить размещаемый блок — **98%**, другой предмет — **2%**. Внутри каждой категории шансы равны, в том числе для наград из установленных модов. Сам генератор, воздух, технические и отключённые предметы исключены. В творческом режиме награды нет.
-
-Для установки нужна сборка **Minecraft Java 1.21.1** с **Fabric Loader 0.20.1** или более новой совместимой версией, **Fabric API 0.116.18+1.21.1** и **Java 21**. Скачайте [JAR релиза](https://github.com/4lifeeee/random-all/releases/tag/v1.3.2) и добавьте его в папку `mods` нужной сборки Modrinth App. Мод работает в одиночной игре и по LAN. У хоста и гостей должны совпадать версия мода и набор модов с игровым содержимым.
-
-Название блока, подсказка и сообщения следуют языку Minecraft. Текст мода доступен на русском и английском, а названия наград берутся из переводов игры и установленных модов.
-
-Сборка из исходников на Java 21 запускается командой `./gradlew clean build` или `gradlew.bat clean build` на Windows. Готовый JAR находится в `build/libs/`. Автор — **4life**, лицензия — [CC0-1.0](LICENSE). При разработке, тестировании и подготовке документации использовался OpenAI Codex, при создании текстуры — генерация изображений OpenAI.
